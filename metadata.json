@@ -1,0 +1,7 @@
+{
+  "name": "MediGenius AI 医疗问诊系统",
+  "description": "一个基于人工智能的现代医疗问诊与检查管理平台，支持智能症状分析、体检项目推荐及自动报告生成。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
